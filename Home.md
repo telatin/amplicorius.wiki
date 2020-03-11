@@ -10,9 +10,9 @@ This repository contains datasets, pipelines and utilities to work with *amplico
 ```
  / --  datasets/      -- ...        
     |
-    +- pipelines/     -- ...
+    +- pipelines/     -- ...           (scripts to produce primary output)
     |
-    +- data_analysis/ -- ...
+    +- data_analysis/ -- ...           (output of pipelines, divided by dataset)
     |
     +- scripts/       -- rscripts      (scripts to produce "data_analysis" outputs)
                       |
